@@ -11,7 +11,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/xmidt-org/wrp-go/v5"
+	"github.com/rdkcentral/wrp-go/v5"
 )
 
 type hdr []string

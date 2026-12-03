@@ -3,9 +3,9 @@ module github.com/rdkcentral/wrphttp
 go 1.26.5
 
 require (
+	github.com/rdkcentral/wrp-go/v5 v5.4.9
 	github.com/stretchr/testify v1.12.1
 	github.com/tinylib/msgp v1.6.5
-	github.com/xmidt-org/wrp-go/v5 v5.4.7
 )
 
 require (

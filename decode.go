@@ -15,8 +15,8 @@ import (
 	"net/http"
 	"strings"
 
+	"github.com/rdkcentral/wrp-go/v5"
 	"github.com/tinylib/msgp/msgp"
-	"github.com/xmidt-org/wrp-go/v5"
 )
 
 // DecodeRequest converts an http.Request into wrp messages.  It accepts every

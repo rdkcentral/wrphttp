@@ -12,12 +12,12 @@ import (
 	"strings"
 	"testing"
 
+	"github.com/rdkcentral/wrp-go/v5"
 	"github.com/rdkcentral/wrphttp"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 	v3 "github.com/xmidt-org/wrp-go/v3"
 	v3http "github.com/xmidt-org/wrp-go/v3/wrphttp"
-	"github.com/xmidt-org/wrp-go/v5"
 )
 
 func i64(i int64) *int64 { return &i }
