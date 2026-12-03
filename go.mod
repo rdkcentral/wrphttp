@@ -1,4 +1,4 @@
-module github.com/xmidt-org/wrphttp
+module github.com/rdkcentral/wrphttp
 
 go 1.26.5
 

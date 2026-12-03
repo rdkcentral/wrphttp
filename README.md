@@ -3,11 +3,15 @@
 wrphttp provides a library implementing helper utilities for working with WRP
 messages over HTTP.
 
-[![Build Status](https://github.com/xmidt-org/wrphttp/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/wrphttp/actions/workflows/ci.yml)
-[![codecov](https://codecov.io/gh/xmidt-org/wrphttp/branch/main/graph/badge.svg?token=tWY4sd44iI)](https://codecov.io/gh/xmidt-org/wrphttp)
-[![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/wrphttp/blob/main/LICENSE)
-[![GitHub Release](https://img.shields.io/github/release/xmidt-org/wrphttp.svg)](https://github.com/xmidt-org/wrphttp/releases)
-[![GoDoc](https://pkg.go.dev/badge/github.com/xmidt-org/wrphttp)](https://pkg.go.dev/github.com/xmidt-org/wrphttp)
+[![Build Status](https://github.com/rdkcentral/wrphttp/actions/workflows/ci.yml/badge.svg)](https://github.com/rdkcentral/wrphttp/actions/workflows/ci.yml)
+[![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/rdkcentral/wrphttp/blob/main/LICENSE)
+[![GitHub Release](https://img.shields.io/github/release/rdkcentral/wrphttp.svg)](https://github.com/rdkcentral/wrphttp/releases)
+[![GoDoc](https://pkg.go.dev/badge/github.com/rdkcentral/wrphttp)](https://pkg.go.dev/github.com/rdkcentral/wrphttp)
+
+> [!NOTE]
+> This repository moved from [xmidt-org/wrphttp](https://github.com/xmidt-org/wrphttp).
+> The Go module path is now `github.com/rdkcentral/wrphttp`. To migrate, change
+> imports of `github.com/xmidt-org/wrphttp` to `github.com/rdkcentral/wrphttp`.
 
 ## Table of Contents
 
@@ -24,7 +28,7 @@ By participating, you agree to this Code.
 ## Examples 
 
 To use the wrphttp library, it first should be added as an import in the file you plan to use it.
-Examples can be found at the top of the [GoDoc](https://godoc.org/github.com/xmidt-org/wrphttp).
+Examples can be found at the top of the [GoDoc](https://godoc.org/github.com/rdkcentral/wrphttp).
 
 ## Working with wrp-go/v3
 
