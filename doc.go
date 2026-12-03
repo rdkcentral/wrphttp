@@ -38,7 +38,7 @@ is kept.  wrp-go/v3 splits at every comma.
 
 # Working with wrp-go/v3
 
-Every form github.com/xmidt-org/wrp-go/v3/wrphttp sends is decoded, subject to
+Every form github.com/rdkcentral/wrp-go/v3/wrphttp sends is decoded, subject to
 validation (see below).  To send
 messages a wrp-go/v3 peer can read, use the default options or AsJSON, and do
 not use:
