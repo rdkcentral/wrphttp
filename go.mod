@@ -1,6 +1,6 @@
 module github.com/rdkcentral/wrphttp
 
-go 1.26.5
+go 1.26.10
 
 require (
 	github.com/rdkcentral/wrp-go/v5 v5.4.9

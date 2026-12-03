@@ -3,7 +3,7 @@
 
 /*
 Package compat verifies that wrphttp interoperates with
-github.com/xmidt-org/wrp-go/v3/wrphttp.  It is a separate module so the v3
+github.com/rdkcentral/wrp-go/v3/wrphttp.  It is a separate module so the v3
 dependencies never become dependencies of wrphttp.
 
 Known gaps, such as features wrp-go/v3 does not have, are marked in the test
