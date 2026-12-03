@@ -1,4 +1,4 @@
-module github.com/xmidt-org/wrphttp/compat
+module github.com/rdkcentral/wrphttp/compat
 
 go 1.26.5
 
@@ -6,7 +6,7 @@ require (
 	github.com/stretchr/testify v1.12.1
 	github.com/xmidt-org/wrp-go/v3 v3.7.0
 	github.com/xmidt-org/wrp-go/v5 v5.4.7
-	github.com/xmidt-org/wrphttp v0.0.0
+	github.com/rdkcentral/wrphttp v0.0.0
 )
 
 require (
@@ -21,4 +21,4 @@ require (
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
 )
 
-replace github.com/xmidt-org/wrphttp => ../
+replace github.com/rdkcentral/wrphttp => ../
