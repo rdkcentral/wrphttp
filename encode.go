@@ -13,8 +13,8 @@ import (
 	"net/http"
 	"net/textproto"
 
+	"github.com/rdkcentral/wrp-go/v5"
 	"github.com/tinylib/msgp/msgp"
-	"github.com/xmidt-org/wrp-go/v5"
 )
 
 type compressor func(io.Writer) (io.WriteCloser, error)
