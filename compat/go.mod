@@ -4,7 +4,7 @@ go 1.26.10
 
 require (
 	github.com/rdkcentral/wrp-go/v3 v3.7.6
-	github.com/rdkcentral/wrp-go/v5 v5.4.9
+	github.com/rdkcentral/wrp-go/v5 v5.4.10
 	github.com/rdkcentral/wrphttp v0.4.4
 	github.com/stretchr/testify v1.12.1
 )
